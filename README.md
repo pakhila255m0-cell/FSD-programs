@@ -1,6 +1,6 @@
 <html>
-<body>
     <title>LIST</title>
+<body>
     <h3>Ordered List</h3>
     <ol>
         <li>Java</li>
