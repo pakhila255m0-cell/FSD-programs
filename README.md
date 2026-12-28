@@ -7,7 +7,6 @@
         <li>Java</li>
         <li>Python</li>
         <li>HTML</li>
-        <li>CSS</li>
         <li>Java script</li>
         <li>Data structures</li>
     </ol>
