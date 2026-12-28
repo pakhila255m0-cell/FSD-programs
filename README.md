@@ -1,9 +1,6 @@
 
 <!DOCTYPE html>
 <html>
-<head>
-    <title>LIST</title>
-</head>
 <body>
     <h3>Ordered List</h3>
     <ol>
