@@ -1,5 +1,4 @@
 <html>
-    <title>LIST</title>
 <body>
     <h3>Ordered List</h3>
     <ol>
@@ -8,6 +7,7 @@
         <li>HTML</li>
         <li>CSS</li>
         <li>Java script</li>
+        <li>Data structures</li>
     </ol>
 </body>
 </html>
