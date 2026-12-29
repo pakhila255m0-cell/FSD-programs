@@ -1,4 +1,4 @@
---Ordered list--
+<!--Ordered list-->
 <html>
 <body>
     <h3>Ordered List</h3>
@@ -13,7 +13,7 @@
 </body>
 </html>
 
---Unordered list--
+<!--Unordered list-->
 <html>
 <body>
     <h2>Unordered List</h2>
@@ -26,7 +26,7 @@
 </body>
 </html>
 
---Description List--
+<!--Description List-->
 <html>
 <body>
     <h2>Description List</h2>
