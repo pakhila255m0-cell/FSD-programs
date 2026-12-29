@@ -16,7 +16,7 @@
 <!--Unordered list-->
 <html>
 <body>
-    <h2>Unordered List</h2>
+    <h3>Unordered List</h3>
     <ul>
         <li>Apple</li>
         <li>Mango</li>
@@ -29,7 +29,7 @@
 <!--Description List-->
 <html>
 <body>
-    <h2>Description List</h2>
+    <h3>Description List</h3>
     <dl>
         <dt>HTML</dt>
         <dd>HTML stands for Hyper Text Markup Language.</dd>
