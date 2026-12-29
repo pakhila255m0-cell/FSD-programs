@@ -1,7 +1,7 @@
 <!--Ordered list-->
 <html>
 <body>
-    <h3>Ordered List</h3>
+    <h2>Ordered List</h2>
     <ol>
         <li>Java</li>
         <li>Python</li>
@@ -16,7 +16,7 @@
 <!--Unordered list-->
 <html>
 <body>
-    <h3>Unordered List</h3>
+    <h2>Unordered List</h2>
     <ul>
         <li>Apple</li>
         <li>Mango</li>
@@ -29,7 +29,7 @@
 <!--Description List-->
 <html>
 <body>
-    <h3>Description List</h3>
+    <h2>Description List</h2>
     <dl>
         <dt>HTML</dt>
         <dd>HTML stands for Hyper Text Markup Language.</dd>
